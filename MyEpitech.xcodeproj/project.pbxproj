@@ -1,0 +1,987 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A08F64532F20C7DC002DC1BF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08F64522F20C7DC002DC1BF /* AppDelegate.swift */; };
+		A08F64552F20C7DC002DC1BF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08F64542F20C7DC002DC1BF /* SceneDelegate.swift */; };
+		A08F64582F20C7DC002DC1BF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A08F64562F20C7DC002DC1BF /* LaunchScreen.storyboard */; };
+		A08F645B2F20C7DC002DC1BF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A08F64592F20C7DC002DC1BF /* Main.storyboard */; };
+		A08F64642F20C7DC002DC1BF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08F64632F20C7DC002DC1BF /* AppDelegate.swift */; };
+		A08F64672F20C7DC002DC1BF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A08F64652F20C7DC002DC1BF /* Main.storyboard */; };
+		A08F646E2F20C7DC002DC1BF /* MyEpitech Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A08F646D2F20C7DC002DC1BF /* MyEpitech Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A08F64782F20C7DC002DC1BF /* MyEpitech Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A08F64772F20C7DC002DC1BF /* MyEpitech Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A08F647D2F20C7DC002DC1BF /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = A08F64422F20C7DB002DC1BF /* Main.html */; };
+		A08F647E2F20C7DC002DC1BF /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = A08F64422F20C7DB002DC1BF /* Main.html */; };
+		A08F647F2F20C7DC002DC1BF /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = A08F64442F20C7DB002DC1BF /* Icon.png */; };
+		A08F64802F20C7DC002DC1BF /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = A08F64442F20C7DB002DC1BF /* Icon.png */; };
+		A08F64812F20C7DC002DC1BF /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = A08F64452F20C7DB002DC1BF /* Style.css */; };
+		A08F64822F20C7DC002DC1BF /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = A08F64452F20C7DB002DC1BF /* Style.css */; };
+		A08F64832F20C7DC002DC1BF /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = A08F64462F20C7DB002DC1BF /* Script.js */; };
+		A08F64842F20C7DC002DC1BF /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = A08F64462F20C7DB002DC1BF /* Script.js */; };
+		A08F64852F20C7DC002DC1BF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08F64472F20C7DB002DC1BF /* ViewController.swift */; };
+		A08F64862F20C7DC002DC1BF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08F64472F20C7DB002DC1BF /* ViewController.swift */; };
+		A08F64872F20C7DC002DC1BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A08F64482F20C7DC002DC1BF /* Assets.xcassets */; };
+		A08F64882F20C7DC002DC1BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A08F64482F20C7DC002DC1BF /* Assets.xcassets */; };
+		A08F64892F20C7DC002DC1BF /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08F644A2F20C7DC002DC1BF /* SafariWebExtensionHandler.swift */; };
+		A08F648A2F20C7DC002DC1BF /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08F644A2F20C7DC002DC1BF /* SafariWebExtensionHandler.swift */; };
+		A08F64A22F20C7DC002DC1BF /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = A08F649C2F20C7DC002DC1BF /* icon.png */; };
+		A08F64A32F20C7DC002DC1BF /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = A08F649D2F20C7DC002DC1BF /* background.js */; };
+		A08F64A42F20C7DC002DC1BF /* README.MD in Resources */ = {isa = PBXBuildFile; fileRef = A08F649E2F20C7DC002DC1BF /* README.MD */; };
+		A08F64A62F20C7DC002DC1BF /* script.js in Resources */ = {isa = PBXBuildFile; fileRef = A08F64A02F20C7DC002DC1BF /* script.js */; };
+		A08F64A72F20C7DC002DC1BF /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = A08F64A12F20C7DC002DC1BF /* manifest.json */; };
+		A08F64A82F20C7DC002DC1BF /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = A08F649C2F20C7DC002DC1BF /* icon.png */; };
+		A08F64A92F20C7DC002DC1BF /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = A08F649D2F20C7DC002DC1BF /* background.js */; };
+		A08F64AA2F20C7DC002DC1BF /* README.MD in Resources */ = {isa = PBXBuildFile; fileRef = A08F649E2F20C7DC002DC1BF /* README.MD */; };
+		A08F64AC2F20C7DC002DC1BF /* script.js in Resources */ = {isa = PBXBuildFile; fileRef = A08F64A02F20C7DC002DC1BF /* script.js */; };
+		A08F64AD2F20C7DC002DC1BF /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = A08F64A12F20C7DC002DC1BF /* manifest.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A08F646F2F20C7DC002DC1BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A08F643C2F20C7DB002DC1BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A08F646C2F20C7DC002DC1BF;
+			remoteInfo = "MyEpitech Extension (iOS)";
+		};
+		A08F64792F20C7DC002DC1BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A08F643C2F20C7DB002DC1BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A08F64762F20C7DC002DC1BF;
+			remoteInfo = "MyEpitech Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A08F64902F20C7DC002DC1BF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A08F646E2F20C7DC002DC1BF /* MyEpitech Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F64972F20C7DC002DC1BF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A08F64782F20C7DC002DC1BF /* MyEpitech Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A08F64432F20C7DB002DC1BF /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		A08F64442F20C7DB002DC1BF /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		A08F64452F20C7DB002DC1BF /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		A08F64462F20C7DB002DC1BF /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		A08F64472F20C7DB002DC1BF /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		A08F64482F20C7DC002DC1BF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A08F644A2F20C7DC002DC1BF /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		A08F644F2F20C7DC002DC1BF /* MyEpitech.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyEpitech.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A08F64522F20C7DC002DC1BF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A08F64542F20C7DC002DC1BF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A08F64572F20C7DC002DC1BF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A08F645A2F20C7DC002DC1BF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		A08F645C2F20C7DC002DC1BF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A08F64612F20C7DC002DC1BF /* MyEpitech.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyEpitech.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A08F64632F20C7DC002DC1BF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A08F64662F20C7DC002DC1BF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		A08F64682F20C7DC002DC1BF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A08F646D2F20C7DC002DC1BF /* MyEpitech Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "MyEpitech Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A08F64722F20C7DC002DC1BF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A08F64772F20C7DC002DC1BF /* MyEpitech Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "MyEpitech Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A08F647C2F20C7DC002DC1BF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A08F649C2F20C7DC002DC1BF /* icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = icon.png; path = ../../icon.png; sourceTree = "<group>"; };
+		A08F649D2F20C7DC002DC1BF /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../background.js; sourceTree = "<group>"; };
+		A08F649E2F20C7DC002DC1BF /* README.MD */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.MD; path = ../../README.MD; sourceTree = "<group>"; };
+		A08F64A02F20C7DC002DC1BF /* script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = script.js; path = ../../script.js; sourceTree = "<group>"; };
+		A08F64A12F20C7DC002DC1BF /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../manifest.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A08F644C2F20C7DC002DC1BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F645E2F20C7DC002DC1BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F646A2F20C7DC002DC1BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F64742F20C7DC002DC1BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A08F643B2F20C7DB002DC1BF = {
+			isa = PBXGroup;
+			children = (
+				A08F64402F20C7DB002DC1BF /* Shared (App) */,
+				A08F64492F20C7DC002DC1BF /* Shared (Extension) */,
+				A08F64512F20C7DC002DC1BF /* iOS (App) */,
+				A08F64622F20C7DC002DC1BF /* macOS (App) */,
+				A08F64712F20C7DC002DC1BF /* iOS (Extension) */,
+				A08F647B2F20C7DC002DC1BF /* macOS (Extension) */,
+				A08F64502F20C7DC002DC1BF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A08F64402F20C7DB002DC1BF /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				A08F64472F20C7DB002DC1BF /* ViewController.swift */,
+				A08F64482F20C7DC002DC1BF /* Assets.xcassets */,
+				A08F64412F20C7DB002DC1BF /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		A08F64412F20C7DB002DC1BF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A08F64422F20C7DB002DC1BF /* Main.html */,
+				A08F64442F20C7DB002DC1BF /* Icon.png */,
+				A08F64452F20C7DB002DC1BF /* Style.css */,
+				A08F64462F20C7DB002DC1BF /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A08F64492F20C7DC002DC1BF /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				A08F649B2F20C7DC002DC1BF /* Resources */,
+				A08F644A2F20C7DC002DC1BF /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		A08F64502F20C7DC002DC1BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A08F644F2F20C7DC002DC1BF /* MyEpitech.app */,
+				A08F64612F20C7DC002DC1BF /* MyEpitech.app */,
+				A08F646D2F20C7DC002DC1BF /* MyEpitech Extension.appex */,
+				A08F64772F20C7DC002DC1BF /* MyEpitech Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A08F64512F20C7DC002DC1BF /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				A08F64522F20C7DC002DC1BF /* AppDelegate.swift */,
+				A08F64542F20C7DC002DC1BF /* SceneDelegate.swift */,
+				A08F64562F20C7DC002DC1BF /* LaunchScreen.storyboard */,
+				A08F64592F20C7DC002DC1BF /* Main.storyboard */,
+				A08F645C2F20C7DC002DC1BF /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		A08F64622F20C7DC002DC1BF /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				A08F64632F20C7DC002DC1BF /* AppDelegate.swift */,
+				A08F64652F20C7DC002DC1BF /* Main.storyboard */,
+				A08F64682F20C7DC002DC1BF /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		A08F64712F20C7DC002DC1BF /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				A08F64722F20C7DC002DC1BF /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		A08F647B2F20C7DC002DC1BF /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				A08F647C2F20C7DC002DC1BF /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		A08F649B2F20C7DC002DC1BF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A08F649C2F20C7DC002DC1BF /* icon.png */,
+				A08F649D2F20C7DC002DC1BF /* background.js */,
+				A08F649E2F20C7DC002DC1BF /* README.MD */,
+				A08F64A02F20C7DC002DC1BF /* script.js */,
+				A08F64A12F20C7DC002DC1BF /* manifest.json */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A08F644E2F20C7DC002DC1BF /* MyEpitech (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A08F64912F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech (iOS)" */;
+			buildPhases = (
+				A08F644B2F20C7DC002DC1BF /* Sources */,
+				A08F644C2F20C7DC002DC1BF /* Frameworks */,
+				A08F644D2F20C7DC002DC1BF /* Resources */,
+				A08F64902F20C7DC002DC1BF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A08F64702F20C7DC002DC1BF /* PBXTargetDependency */,
+			);
+			name = "MyEpitech (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "MyEpitech (iOS)";
+			productReference = A08F644F2F20C7DC002DC1BF /* MyEpitech.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A08F64602F20C7DC002DC1BF /* MyEpitech (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A08F64982F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech (macOS)" */;
+			buildPhases = (
+				A08F645D2F20C7DC002DC1BF /* Sources */,
+				A08F645E2F20C7DC002DC1BF /* Frameworks */,
+				A08F645F2F20C7DC002DC1BF /* Resources */,
+				A08F64972F20C7DC002DC1BF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A08F647A2F20C7DC002DC1BF /* PBXTargetDependency */,
+			);
+			name = "MyEpitech (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "MyEpitech (macOS)";
+			productReference = A08F64612F20C7DC002DC1BF /* MyEpitech.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A08F646C2F20C7DC002DC1BF /* MyEpitech Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A08F648D2F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech Extension (iOS)" */;
+			buildPhases = (
+				A08F64692F20C7DC002DC1BF /* Sources */,
+				A08F646A2F20C7DC002DC1BF /* Frameworks */,
+				A08F646B2F20C7DC002DC1BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MyEpitech Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "MyEpitech Extension (iOS)";
+			productReference = A08F646D2F20C7DC002DC1BF /* MyEpitech Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A08F64762F20C7DC002DC1BF /* MyEpitech Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A08F64942F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech Extension (macOS)" */;
+			buildPhases = (
+				A08F64732F20C7DC002DC1BF /* Sources */,
+				A08F64742F20C7DC002DC1BF /* Frameworks */,
+				A08F64752F20C7DC002DC1BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MyEpitech Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "MyEpitech Extension (macOS)";
+			productReference = A08F64772F20C7DC002DC1BF /* MyEpitech Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A08F643C2F20C7DB002DC1BF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A08F644E2F20C7DC002DC1BF = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					A08F64602F20C7DC002DC1BF = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					A08F646C2F20C7DC002DC1BF = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					A08F64762F20C7DC002DC1BF = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = A08F643F2F20C7DB002DC1BF /* Build configuration list for PBXProject "MyEpitech" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A08F643B2F20C7DB002DC1BF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A08F64502F20C7DC002DC1BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A08F644E2F20C7DC002DC1BF /* MyEpitech (iOS) */,
+				A08F64602F20C7DC002DC1BF /* MyEpitech (macOS) */,
+				A08F646C2F20C7DC002DC1BF /* MyEpitech Extension (iOS) */,
+				A08F64762F20C7DC002DC1BF /* MyEpitech Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A08F644D2F20C7DC002DC1BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F647F2F20C7DC002DC1BF /* Icon.png in Resources */,
+				A08F64582F20C7DC002DC1BF /* LaunchScreen.storyboard in Resources */,
+				A08F647D2F20C7DC002DC1BF /* Main.html in Resources */,
+				A08F64832F20C7DC002DC1BF /* Script.js in Resources */,
+				A08F64872F20C7DC002DC1BF /* Assets.xcassets in Resources */,
+				A08F645B2F20C7DC002DC1BF /* Main.storyboard in Resources */,
+				A08F64812F20C7DC002DC1BF /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F645F2F20C7DC002DC1BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F64802F20C7DC002DC1BF /* Icon.png in Resources */,
+				A08F64822F20C7DC002DC1BF /* Style.css in Resources */,
+				A08F64672F20C7DC002DC1BF /* Main.storyboard in Resources */,
+				A08F64842F20C7DC002DC1BF /* Script.js in Resources */,
+				A08F64882F20C7DC002DC1BF /* Assets.xcassets in Resources */,
+				A08F647E2F20C7DC002DC1BF /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F646B2F20C7DC002DC1BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F64AC2F20C7DC002DC1BF /* script.js in Resources */,
+				A08F64AA2F20C7DC002DC1BF /* README.MD in Resources */,
+				A08F64A92F20C7DC002DC1BF /* background.js in Resources */,
+				A08F64AD2F20C7DC002DC1BF /* manifest.json in Resources */,
+				A08F64A82F20C7DC002DC1BF /* icon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F64752F20C7DC002DC1BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F64A62F20C7DC002DC1BF /* script.js in Resources */,
+				A08F64A42F20C7DC002DC1BF /* README.MD in Resources */,
+				A08F64A32F20C7DC002DC1BF /* background.js in Resources */,
+				A08F64A72F20C7DC002DC1BF /* manifest.json in Resources */,
+				A08F64A22F20C7DC002DC1BF /* icon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A08F644B2F20C7DC002DC1BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F64852F20C7DC002DC1BF /* ViewController.swift in Sources */,
+				A08F64532F20C7DC002DC1BF /* AppDelegate.swift in Sources */,
+				A08F64552F20C7DC002DC1BF /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F645D2F20C7DC002DC1BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F64862F20C7DC002DC1BF /* ViewController.swift in Sources */,
+				A08F64642F20C7DC002DC1BF /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F64692F20C7DC002DC1BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F64892F20C7DC002DC1BF /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08F64732F20C7DC002DC1BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A08F648A2F20C7DC002DC1BF /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A08F64702F20C7DC002DC1BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A08F646C2F20C7DC002DC1BF /* MyEpitech Extension (iOS) */;
+			targetProxy = A08F646F2F20C7DC002DC1BF /* PBXContainerItemProxy */;
+		};
+		A08F647A2F20C7DC002DC1BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A08F64762F20C7DC002DC1BF /* MyEpitech Extension (macOS) */;
+			targetProxy = A08F64792F20C7DC002DC1BF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A08F64422F20C7DB002DC1BF /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A08F64432F20C7DB002DC1BF /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		A08F64562F20C7DC002DC1BF /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A08F64572F20C7DC002DC1BF /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		A08F64592F20C7DC002DC1BF /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A08F645A2F20C7DC002DC1BF /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		A08F64652F20C7DC002DC1BF /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A08F64662F20C7DC002DC1BF /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		A08F648B2F20C7DC002DC1BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A08F648C2F20C7DC002DC1BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A08F648E2F20C7DC002DC1BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "MyEpitech Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech.Extension;
+				PRODUCT_NAME = "MyEpitech Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A08F648F2F20C7DC002DC1BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "MyEpitech Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech.Extension;
+				PRODUCT_NAME = "MyEpitech Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A08F64922F20C7DC002DC1BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MyEpitech;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech;
+				PRODUCT_NAME = MyEpitech;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A08F64932F20C7DC002DC1BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MyEpitech;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech;
+				PRODUCT_NAME = MyEpitech;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A08F64952F20C7DC002DC1BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "MyEpitech Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech.Extension;
+				PRODUCT_NAME = "MyEpitech Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A08F64962F20C7DC002DC1BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "MyEpitech Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech.Extension;
+				PRODUCT_NAME = "MyEpitech Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A08F64992F20C7DC002DC1BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MyEpitech;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech;
+				PRODUCT_NAME = MyEpitech;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A08F649A2F20C7DC002DC1BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = MyEpitech;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.MyEpitech;
+				PRODUCT_NAME = MyEpitech;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A08F643F2F20C7DB002DC1BF /* Build configuration list for PBXProject "MyEpitech" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A08F648B2F20C7DC002DC1BF /* Debug */,
+				A08F648C2F20C7DC002DC1BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A08F648D2F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A08F648E2F20C7DC002DC1BF /* Debug */,
+				A08F648F2F20C7DC002DC1BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A08F64912F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A08F64922F20C7DC002DC1BF /* Debug */,
+				A08F64932F20C7DC002DC1BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A08F64942F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A08F64952F20C7DC002DC1BF /* Debug */,
+				A08F64962F20C7DC002DC1BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A08F64982F20C7DC002DC1BF /* Build configuration list for PBXNativeTarget "MyEpitech (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A08F64992F20C7DC002DC1BF /* Debug */,
+				A08F649A2F20C7DC002DC1BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A08F643C2F20C7DB002DC1BF /* Project object */;
+}
